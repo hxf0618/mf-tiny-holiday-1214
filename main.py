@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Revision: shortened the celebration script so the whole holiday,
+# name included, fits comfortably inside the 140-character cap.
 """Invent a tiny holiday for today: a name plus how to celebrate it.
 
 The brief caps the entry at 140 characters, so each draft had to carry
